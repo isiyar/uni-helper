@@ -5,7 +5,6 @@ description = "Helper bot"
 authors = [
     "isiyar <aremijplohih@gmail.com>"
 ]
-readme = "README.md"
 packages = [
     { include = "src" }
 ]
@@ -19,6 +18,8 @@ alembic = "^1.16.5"
 asyncpg = "^0.30.0"
 pydantic-settings = "^2.10.1"
 pydantic = "^2.11.7"
+redis = "^6.4.0"
+httpx = "^0.28.1"
 
 [tool.poetry.group.lint.dependencies]
 ruff = "^0.12.12"
